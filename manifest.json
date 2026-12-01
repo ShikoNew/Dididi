@@ -1,0 +1,14 @@
+{
+  "name": "BackVoid plugin",
+  "description": "Zimowe motywy oraz automatyczny tłumacz wiadomości na język polski dla Discorda (bez roota).",
+  "authors": [
+    {
+      "name": "BackVoid",
+      "id": "0"
+    }
+  ],
+  "main": "src/index.ts",
+  "vendetta": {
+    "icon": "ic_theme_24px"
+  }
+}

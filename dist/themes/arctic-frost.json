@@ -1,0 +1,216 @@
+{
+  "name": "BackVoid — Arktyczny Mróz",
+  "description": "Lodowy granat i krystaliczny błękit (Motyw zimowy z BackVoid plugin)",
+  "authors": [
+    {
+      "name": "BackVoid",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#EAF6FF"
+    ],
+    "HEADER_SECONDARY": [
+      "#B4D4EC"
+    ],
+    "TEXT_NORMAL": [
+      "#EAF6FF"
+    ],
+    "TEXT_MUTED": [
+      "#7498B8"
+    ],
+    "TEXT_LINK": [
+      "#72ECFF"
+    ],
+    "TEXT_BRAND": [
+      "#5CE1E6"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#B4D4EC"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#EAF6FF"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#5CE1E6"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#7498B8"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#B4D4EC"
+    ],
+    "CHANNEL_ICON": [
+      "#9BF0F4"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#0B1622"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#0F1E2E"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#07101A"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#07101A"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#247A8A"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#122437"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#0B1622"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#0F1E2E"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#152B40"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#13293F"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#193550"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#193550"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#1B344D"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#5CE1E622"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#5CE1E633"
+    ],
+    "CHAT_BACKGROUND": [
+      "#0B1622"
+    ],
+    "CHAT_BORDER": [
+      "#1B344D"
+    ],
+    "CHAT_INPUT_CONTAINER_BACKGROUND": [
+      "#13263A"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#13263A"
+    ],
+    "EMBED_BACKGROUND": [
+      "#152B40"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#193550"
+    ],
+    "KEYBOARD": [
+      "#07101A"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#0B1622"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#0F1E2E"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#07101A"
+    ],
+    "BG_BACKDROP": [
+      "#07101A"
+    ],
+    "BG_MOD_FAINT": [
+      "#13293F"
+    ],
+    "BG_MOD_SUBTLE": [
+      "#193550"
+    ],
+    "BG_MOD_STRONG": [
+      "#2B5073"
+    ],
+    "BG_BRAND": [
+      "#5CE1E6"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#112233"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#152B40"
+    ],
+    "BORDER_FAINT": [
+      "#1B344D"
+    ],
+    "BORDER_SUBTLE": [
+      "#1B344D"
+    ],
+    "BORDER_STRONG": [
+      "#2B5073"
+    ],
+    "INPUT_BACKGROUND": [
+      "#13263A"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_BACKGROUND": [
+      "#5CE1E6"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#152B40"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#13263A"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#9BF0F4"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#112233"
+    ],
+    "THREAD_CHANNEL_SPINE": [
+      "#2B5073"
+    ],
+    "ANDROID_RIPPLE": [
+      "#5CE1E626"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#EAF6FF",
+    "PRIMARY_200": "#EAF6FF",
+    "PRIMARY_300": "#B4D4EC",
+    "PRIMARY_360": "#7498B8",
+    "PRIMARY_400": "#7498B8",
+    "PRIMARY_500": "#2B5073",
+    "PRIMARY_530": "#13293F",
+    "PRIMARY_560": "#193550",
+    "PRIMARY_600": "#0B1622",
+    "PRIMARY_630": "#0F1E2E",
+    "PRIMARY_660": "#0F1E2E",
+    "PRIMARY_700": "#07101A",
+    "PRIMARY_730": "#122437",
+    "PRIMARY_800": "#07101A",
+    "PRIMARY_830": "#07101A",
+    "PRIMARY_860": "#07101A",
+    "PRIMARY_900": "#07101A",
+    "BRAND_260": "#9BF0F4",
+    "BRAND_360": "#9BF0F4",
+    "BRAND_400": "#5CE1E6",
+    "BRAND_500": "#5CE1E6",
+    "BRAND_530": "#5CE1E6",
+    "BRAND_560": "#247A8A",
+    "BRAND_600": "#247A8A",
+    "PLUM_15": "#2B5073",
+    "PLUM_16": "#193550",
+    "PLUM_17": "#152B40",
+    "PLUM_18": "#112233",
+    "PLUM_19": "#13263A",
+    "PLUM_20": "#0B1622",
+    "PLUM_21": "#0F1E2E",
+    "PLUM_22": "#0F1E2E",
+    "PLUM_23": "#07101A",
+    "PLUM_24": "#07101A",
+    "PLUM_25": "#07101A",
+    "PLUM_26": "#07101A"
+  }
+}

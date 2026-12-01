@@ -1,0 +1,216 @@
+{
+  "name": "BackVoid — Zorza Polarna",
+  "description": "Polarna czerń z poświatą szmaragdowej zorzy (Motyw zimowy z BackVoid plugin)",
+  "authors": [
+    {
+      "name": "BackVoid",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#E6FFF8"
+    ],
+    "HEADER_SECONDARY": [
+      "#A9D9CD"
+    ],
+    "TEXT_NORMAL": [
+      "#E6FFF8"
+    ],
+    "TEXT_MUTED": [
+      "#689C90"
+    ],
+    "TEXT_LINK": [
+      "#5CF2C8"
+    ],
+    "TEXT_BRAND": [
+      "#38E8B5"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#A9D9CD"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#E6FFF8"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#38E8B5"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#689C90"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#A9D9CD"
+    ],
+    "CHANNEL_ICON": [
+      "#8CF6D7"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#081619"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#0C2025"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#050F12"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#050F12"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#1D8065"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#102B31"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#081619"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#0C2025"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#122E36"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#123238"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#173E46"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#173E46"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#163840"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#38E8B522"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#38E8B533"
+    ],
+    "CHAT_BACKGROUND": [
+      "#081619"
+    ],
+    "CHAT_BORDER": [
+      "#163840"
+    ],
+    "CHAT_INPUT_CONTAINER_BACKGROUND": [
+      "#112E34"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#112E34"
+    ],
+    "EMBED_BACKGROUND": [
+      "#122E36"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#173E46"
+    ],
+    "KEYBOARD": [
+      "#050F12"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#081619"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#0C2025"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#050F12"
+    ],
+    "BG_BACKDROP": [
+      "#050F12"
+    ],
+    "BG_MOD_FAINT": [
+      "#123238"
+    ],
+    "BG_MOD_SUBTLE": [
+      "#173E46"
+    ],
+    "BG_MOD_STRONG": [
+      "#245763"
+    ],
+    "BG_BRAND": [
+      "#38E8B5"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#0D2329"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#122E36"
+    ],
+    "BORDER_FAINT": [
+      "#163840"
+    ],
+    "BORDER_SUBTLE": [
+      "#163840"
+    ],
+    "BORDER_STRONG": [
+      "#245763"
+    ],
+    "INPUT_BACKGROUND": [
+      "#112E34"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_BACKGROUND": [
+      "#38E8B5"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#122E36"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#112E34"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#8CF6D7"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#0D2329"
+    ],
+    "THREAD_CHANNEL_SPINE": [
+      "#245763"
+    ],
+    "ANDROID_RIPPLE": [
+      "#38E8B526"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#E6FFF8",
+    "PRIMARY_200": "#E6FFF8",
+    "PRIMARY_300": "#A9D9CD",
+    "PRIMARY_360": "#689C90",
+    "PRIMARY_400": "#689C90",
+    "PRIMARY_500": "#245763",
+    "PRIMARY_530": "#123238",
+    "PRIMARY_560": "#173E46",
+    "PRIMARY_600": "#081619",
+    "PRIMARY_630": "#0C2025",
+    "PRIMARY_660": "#0C2025",
+    "PRIMARY_700": "#050F12",
+    "PRIMARY_730": "#102B31",
+    "PRIMARY_800": "#050F12",
+    "PRIMARY_830": "#050F12",
+    "PRIMARY_860": "#050F12",
+    "PRIMARY_900": "#050F12",
+    "BRAND_260": "#8CF6D7",
+    "BRAND_360": "#8CF6D7",
+    "BRAND_400": "#38E8B5",
+    "BRAND_500": "#38E8B5",
+    "BRAND_530": "#38E8B5",
+    "BRAND_560": "#1D8065",
+    "BRAND_600": "#1D8065",
+    "PLUM_15": "#245763",
+    "PLUM_16": "#173E46",
+    "PLUM_17": "#122E36",
+    "PLUM_18": "#0D2329",
+    "PLUM_19": "#112E34",
+    "PLUM_20": "#081619",
+    "PLUM_21": "#0C2025",
+    "PLUM_22": "#0C2025",
+    "PLUM_23": "#050F12",
+    "PLUM_24": "#050F12",
+    "PLUM_25": "#050F12",
+    "PLUM_26": "#050F12"
+  }
+}

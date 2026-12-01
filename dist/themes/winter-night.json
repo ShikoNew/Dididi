@@ -1,0 +1,216 @@
+{
+  "name": "BackVoid — Zimowa Noc",
+  "description": "Głęboki zimowy indygo ze srebrnym szronem (Motyw zimowy z BackVoid plugin)",
+  "authors": [
+    {
+      "name": "BackVoid",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#E5EEFF"
+    ],
+    "HEADER_SECONDARY": [
+      "#B3C3E6"
+    ],
+    "TEXT_NORMAL": [
+      "#E5EEFF"
+    ],
+    "TEXT_MUTED": [
+      "#7284AD"
+    ],
+    "TEXT_LINK": [
+      "#8FB6FF"
+    ],
+    "TEXT_BRAND": [
+      "#7AA2F7"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#B3C3E6"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#E5EEFF"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#7AA2F7"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#7284AD"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#B3C3E6"
+    ],
+    "CHANNEL_ICON": [
+      "#AEC8FF"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#0A0E1A"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#101628"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#060912"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#060912"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#3B5998"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#151D35"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#0A0E1A"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#101628"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#18223D"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#17203B"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#1E2A4D"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#1E2A4D"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#1C2645"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#7AA2F722"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#7AA2F733"
+    ],
+    "CHAT_BACKGROUND": [
+      "#0A0E1A"
+    ],
+    "CHAT_BORDER": [
+      "#1C2645"
+    ],
+    "CHAT_INPUT_CONTAINER_BACKGROUND": [
+      "#161F38"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#161F38"
+    ],
+    "EMBED_BACKGROUND": [
+      "#18223D"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#1E2A4D"
+    ],
+    "KEYBOARD": [
+      "#060912"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#0A0E1A"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#101628"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#060912"
+    ],
+    "BG_BACKDROP": [
+      "#060912"
+    ],
+    "BG_MOD_FAINT": [
+      "#17203B"
+    ],
+    "BG_MOD_SUBTLE": [
+      "#1E2A4D"
+    ],
+    "BG_MOD_STRONG": [
+      "#2E3F70"
+    ],
+    "BG_BRAND": [
+      "#7AA2F7"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#12192E"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#18223D"
+    ],
+    "BORDER_FAINT": [
+      "#1C2645"
+    ],
+    "BORDER_SUBTLE": [
+      "#1C2645"
+    ],
+    "BORDER_STRONG": [
+      "#2E3F70"
+    ],
+    "INPUT_BACKGROUND": [
+      "#161F38"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_BACKGROUND": [
+      "#7AA2F7"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#18223D"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#161F38"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#AEC8FF"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#12192E"
+    ],
+    "THREAD_CHANNEL_SPINE": [
+      "#2E3F70"
+    ],
+    "ANDROID_RIPPLE": [
+      "#7AA2F726"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#E5EEFF",
+    "PRIMARY_200": "#E5EEFF",
+    "PRIMARY_300": "#B3C3E6",
+    "PRIMARY_360": "#7284AD",
+    "PRIMARY_400": "#7284AD",
+    "PRIMARY_500": "#2E3F70",
+    "PRIMARY_530": "#17203B",
+    "PRIMARY_560": "#1E2A4D",
+    "PRIMARY_600": "#0A0E1A",
+    "PRIMARY_630": "#101628",
+    "PRIMARY_660": "#101628",
+    "PRIMARY_700": "#060912",
+    "PRIMARY_730": "#151D35",
+    "PRIMARY_800": "#060912",
+    "PRIMARY_830": "#060912",
+    "PRIMARY_860": "#060912",
+    "PRIMARY_900": "#060912",
+    "BRAND_260": "#AEC8FF",
+    "BRAND_360": "#AEC8FF",
+    "BRAND_400": "#7AA2F7",
+    "BRAND_500": "#7AA2F7",
+    "BRAND_530": "#7AA2F7",
+    "BRAND_560": "#3B5998",
+    "BRAND_600": "#3B5998",
+    "PLUM_15": "#2E3F70",
+    "PLUM_16": "#1E2A4D",
+    "PLUM_17": "#18223D",
+    "PLUM_18": "#12192E",
+    "PLUM_19": "#161F38",
+    "PLUM_20": "#0A0E1A",
+    "PLUM_21": "#101628",
+    "PLUM_22": "#101628",
+    "PLUM_23": "#060912",
+    "PLUM_24": "#060912",
+    "PLUM_25": "#060912",
+    "PLUM_26": "#060912"
+  }
+}

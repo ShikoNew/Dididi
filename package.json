@@ -1,0 +1,19 @@
+{
+  "name": "backvoid-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BackVoid plugin for Discord Android (Revenge / Bunny / Kettu / Vendetta) - Winter Themes & Auto Polish Translator",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^28.0.3",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "esbuild": "^0.25.0",
+    "rollup": "^4.34.0",
+    "typescript": "^5.7.3"
+  }
+}
