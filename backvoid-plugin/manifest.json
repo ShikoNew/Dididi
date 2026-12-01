@@ -1,0 +1,15 @@
+{
+  "name": "BackVoid plugin",
+  "description": "Zimowe motywy z tłem (Discord 355.x), ikona translatora na pasku pisania (PL→EN/RU/...), dwukierunkowy tłumacz i losowe znaki 6s.",
+  "authors": [
+    {
+      "name": "BackVoid",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_theme_24px"
+  },
+  "hash": "476a17b6999b9b1d3ef119a6a466de8785942c64dbae54cb0f43d3d179cc488a"
+}
