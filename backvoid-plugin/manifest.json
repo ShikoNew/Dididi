@@ -1,0 +1,15 @@
+{
+  "name": "BackVoid plugin",
+  "description": "Ultra 3D zimowe motywy z animacjami GPU, ikona translatora (PL→EN/RU/...), dwukierunkowy tłumacz i krypto-język z suwakami czasu i edycji.",
+  "authors": [
+    {
+      "name": "BackVoid",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_theme_24px"
+  },
+  "hash": "1e92adf11e2803ffcf2364b5e0c1e824b599396d3085915ddb4b10b17665bdf3"
+}
