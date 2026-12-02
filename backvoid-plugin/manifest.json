@@ -1,0 +1,15 @@
+{
+  "name": "BackVoid plugin",
+  "description": "Prawdziwe zimowe góry + realny śnieg 3D, dynamiczny motyw Krypto 12.56., bootowanie 3D z logo BackVøid, usuwanie prezentu, zawsze piszę, tłumacz i krypto-język.",
+  "authors": [
+    {
+      "name": "BackVoid",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_theme_24px"
+  },
+  "hash": "e9cab3d1dd7b535339c9454245c4ea9374109ef664e650443dac55f10a63c9e5"
+}
