@@ -1,0 +1,25 @@
+{
+  "name": "BackVoid plugin",
+  "description": "Zimowe motywy, RPC (W grze + Muzyka), Backvoid Bot, zawsze pisze, tłumacz, krypto-język i ukryte kanały.",
+  "authors": [
+    {
+      "name": "BackVoid",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_theme_24px"
+  },
+<<<<<<< HEAD
+  "hash": "2fdb71eb024e88c345954211df52a5ad110b18a683702657637cefb4f5ee7563",
+  "buildId": "3a06e63d0de7634a64c0d925",
+  "buildTime": "01.01.2027 00:19:02",
+  "buildTimestamp": 1798759142493
+=======
+  "hash": "198ecbd11b06f31151f783213783da215c93d3f910a7817ebef4139d633daabd",
+  "buildId": "777969ff76b65472e1583585",
+  "buildTime": "01.01.2027 11:23:02",
+  "buildTimestamp": 1798798982362
+>>>>>>> 3f6c654 (Auto-update 2027-01-01 11:23:29)
+}
